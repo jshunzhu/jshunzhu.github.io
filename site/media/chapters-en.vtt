@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:14.000
+Rock thin sections under polarized light
+
+00:00:14.000 --> 00:00:46.500
+Watching one grain brighten and darken
+
+00:00:46.500 --> 00:00:58.800
+Preparing a rock thin section
+
+00:00:58.800 --> 00:01:32.800
+The light path through crossed polarizers
+
+00:01:32.800 --> 00:01:55.800
+Optical path difference from thickness and refractive index
+
+00:01:55.800 --> 00:02:22.833
+From optical path difference to phase difference
+
+00:02:22.833 --> 00:02:43.100
+Measuring the angle from extinction
+
+00:02:43.100 --> 00:03:28.100
+Projecting and adding the fast and slow components
+
+00:03:28.100 --> 00:05:53.333
+From wavelength-dependent transmission to interference color
+
+00:05:53.333 --> 00:06:32.200
+How grain brightness changes as the stage rotates
+
+00:06:32.200 --> 00:07:21.167
+Exposures sample a continuous optical response
+
+00:07:21.167 --> 00:07:53.467
+Spectral and angular factors in transmitted intensity
+
+00:07:53.467 --> 00:10:07.167
+From the transmitted spectrum to RGB
+
+00:10:07.167 --> 00:10:22.000
+Hue remains constant away from extinction
+
+00:10:22.000 --> 00:10:40.000
+Saturation stays constant as brightness varies
+
+00:10:40.000 --> 00:14:52.400
+From image reconstruction to physics-guided data synthesis
+
+00:14:52.400 --> 00:15:04.567
+Combining two sets of grain brightness measurements
+
+00:15:04.567 --> 00:15:42.900
+Pixelwise blending of two reference images
+
+00:15:42.900 --> 00:16:21.067
+Blending multiple reference images
+
+00:16:21.067 --> 00:17:08.567
+Model and interpolated brightness at an intermediate angle
+
+00:17:08.567 --> 00:17:39.033
+A local error bound from the curvature of the brightness function
+
+00:17:39.033 --> 00:18:06.333
+Using periodicity to choose the intermediate stage angle
+
+00:18:06.333 --> 00:18:43.333
+Brightness error from coordinates on the unit circle
+
+00:18:43.333 --> 00:19:07.333
+Maximum normalized brightness error at equal weights
+
+00:19:07.333 --> 00:19:37.333
+The exact error bound at the midpoint
+
+00:19:37.333 --> 00:20:07.333
+Sampling interval and maximum normalized brightness error
+
+00:20:07.333 --> 00:20:41.167
+Using LIB for semantic segmentation training
+
+00:20:41.167 --> 00:20:54.067
+Offline LIB generates samples before training
+
+00:20:54.067 --> 00:21:21.700
+Stratified uniform sampling for online LIB
+
+00:21:21.700 --> 00:21:44.333
+Training data flow for offline and online LIB

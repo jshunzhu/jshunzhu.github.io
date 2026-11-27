@@ -1,0 +1,27 @@
+
+.map-page { max-width: 1060px; padding-block: clamp(30px,5vw,70px); }
+.map-page h1,.map-page h2 { font-family: Spectral, Georgia, "Songti SC", serif; line-height: 1.15; margin: 0; }
+.map-page h1 { font-size: clamp(2.7rem,7vw,5.4rem); letter-spacing: -.04em; }
+.map-page h1+p,.note,.atlas small,#status { color: var(--soft); }
+.map-page section { margin-top: 2.3rem; }
+.section-top { display: flex; flex-wrap: wrap; align-items: baseline; gap: .4rem 1.5rem; justify-content: space-between; }
+.section-top span,.section-top a,.atlas small,.map-sheet figcaption { font-size: .82rem; color: var(--soft); }
+.atlas { border-block: 1px solid var(--line); padding: 1.25rem 0; }
+.map-sheet { margin: 1rem 0; }
+.map-sheet img { display: block; width: 100%; height: auto; }
+.map-sheet figcaption { margin-top: .4rem; }
+html:lang(zh) [data-map-lang="en"],html:lang(en) [data-map-lang="zh"] { display: none; }
+.china-map { margin-bottom: .75rem; }
+.china-map summary { cursor: pointer; }
+.metrics { display: grid; grid-template-columns: repeat(3,1fr); margin: 1rem 0 0; }
+.metrics div { padding: 1rem .7rem 1rem 0; border-top: 1px solid var(--line); }
+.metrics dt { font-size: .86rem; color: var(--soft); }
+.metrics dd { margin: .25rem 0 0; font: 2rem/1.2 Spectral, Georgia, serif; font-variant-numeric: tabular-nums; }
+.tables { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(20px,6vw,70px); }
+.tables table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; margin-top: 1rem; }
+.tables th,.tables td { padding: .45rem .15rem; text-align: end; border-bottom: 1px solid var(--line); }
+.tables th { color: var(--soft); font-size: .85rem; }
+.tables th:first-child,.tables td:first-child { text-align: start; }
+#countries td:last-child { padding-inline: .45rem; background: linear-gradient(#dce8de,#dce8de) left center / var(--visit-share,0%) 70% no-repeat; }
+.note { margin-top: 2rem; font-size: .87rem; }
+@media(max-width:650px) { .metrics { grid-template-columns: repeat(2,1fr); } .tables { grid-template-columns: 1fr; gap: 0; } }

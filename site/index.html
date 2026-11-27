@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f5f0">
+  <meta name="description" content="A research film by Zhu JiaShun, Jiang WeiMing and Yang Jie, from crossed-polarized thin-section microscopy to LIB data synthesis for semantic segmentation." data-zh-content="Zhu JiaShun、Jiang WeiMing、Yang Jie 的论文影片。从岩石薄片的正交偏光成像，到用于语义分割训练的 LIB 数据合成。">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Physics-informed data synthesis improves semantic segmentation of rock thin sections">
+  <meta property="og:description" content="A bilingual research video on mineral interference colors and physics-informed image synthesis for rock thin-section segmentation." data-zh-content="中英双语研究视频，介绍矿物干涉色的形成及物理图像合成在岩石薄片语义分割中的应用。">
+  <meta property="og:image" content="https://jshunzhu.github.io/media/cover-en.jpg" data-zh-content="https://jshunzhu.github.io/media/cover.jpg">
+  <meta property="og:url" content="https://jshunzhu.github.io/">
+  <link rel="icon" type="image/png" href="media/lens.png">
+  <link rel="stylesheet" href="style.css?v=2">
+  <title>Physics-informed data synthesis improves semantic segmentation of rock thin sections</title>
+  <script src="player.js" defer></script>
+  <script src="analytics-config.js" defer></script>
+  <script src="visit.js" defer></script>
+</head>
+<body>
+  <header class="masthead page-width">
+    <a class="brand" href="#top" lang="en"><img src="media/lens.png" alt="" width="34" height="34"><span>Thin Section semantic segmentation<wbr><span class="brand-method"><span class="brand-slash">/</span>Physics informed method</span></span></a>
+    <nav aria-label="Page navigation" data-zh-label="页面导航"><a href="#film" class="bilingual"><span lang="en">Film</span><span lang="zh-CN">研究影片</span></a><a href="#chapters" class="bilingual"><span lang="en">Chapters</span><span lang="zh-CN">章节</span></a><a href="https://doi.org/10.21203/rs.3.rs-9405252/v1" class="bilingual"><span lang="en">Preprint</span><span lang="zh-CN">预印本</span></a></nav>
+    <div class="language-switch" role="group" aria-label="中文 / English" hidden>
+      <button type="button" lang="zh-CN" data-language="zh" aria-label="中文" aria-pressed="false">中</button>
+      <button type="button" lang="en" data-language="en" aria-label="English" aria-pressed="true">En</button>
+    </div>
+    <noscript><a lang="zh-CN" href="media/thin-section-lib-zh.mp4">中文影片</a></noscript>
+  </header>
+  <main class="page-width">
+    <section class="feature" aria-labelledby="paper-title">
+      <div class="paper">
+        <p class="journal"><i lang="en">Communications Engineering</i><span class="bilingual"><span lang="en">Under second-round review</span><span lang="zh-CN">第二轮审稿中</span></span></p>
+        <h1 class="publication-title" id="paper-title" lang="en">Physics-informed data synthesis improves semantic segmentation of rock thin sections</h1>
+        <div class="publication-authors">
+          <p class="byline" lang="en"><strong class="author-name" title="First author" data-zh-title="第一作者">Zhu JiaShun</strong>, <span class="author-name" title="Second author" data-zh-title="第二作者">Jiang WeiMing</span>, <span class="author-name" aria-describedby="correspondence-note">Yang Jie<sup aria-hidden="true">*</sup></span></p>
+          <p class="bilingual author-note" id="correspondence-note"><span lang="en"><span aria-hidden="true">*</span> Corresponding author</span><span lang="zh-CN"><span aria-hidden="true">*</span> 通讯作者</span></p>
+        </div>
+        <div class="preprint"><a class="paper-link" href="https://doi.org/10.21203/rs.3.rs-9405252/v1"><span class="document-icon" aria-hidden="true"></span>Research Square, v1</a><p class="bilingual"><span lang="en">The public preprint is version 1. A substantially revised manuscript is under review.</span><span lang="zh-CN">公开预印本为第一版。当前送审稿已作大幅修订。</span></p></div>
+      </div>
+      <figure class="teaser" id="film" aria-labelledby="paper-title">
+        <div class="screen">
+          <video id="player" controls playsinline preload="none" poster="media/cover-en.jpg" data-zh-poster="media/cover.jpg" aria-label="Research video" data-zh-label="研究视频">
+            <source src="media/thin-section-lib-en.mp4" type="video/mp4">
+            <track kind="chapters" src="media/chapters-en.vtt" srclang="en" label="English chapters">
+            <a href="media/thin-section-lib-en.mp4" data-zh-href="media/thin-section-lib-zh.mp4" data-zh="打开 MP4 影片">Open the MP4 film</a>
+          </video>
+          <button class="cover-button" type="button" hidden aria-label="Play" data-zh-label="播放"><span class="play-glyph" aria-hidden="true"></span><time datetime="PT21M44.333S">21:44</time></button>
+        </div>
+      </figure>
+      <p class="bilingual summary"><span lang="en">Rotating the microscope stage reveals variations in the brightness of minerals in rock thin-section images acquired under crossed polarizers. Taking this optical phenomenon as a starting point, this video explains the mechanisms underlying the formation of mineral interference colors and the patterns governing their brightness variations. Motivated by both the computational constraints of research exploration and model training and the ambition to make original contributions to artificial intelligence by leveraging distinctive domain-specific expertise, we shift our research focus from a model-centric to a data-centric approach, exploring how the physical knowledge inherent in scientific images can be translated into methodological innovation at the data level. To this end, we develop a physics-informed image synthesis method through rigorous mathematical derivation and theoretical proof. The method offers plug-and-play compatibility without requiring modifications to model architectures or training procedures and is subsequently applied to the generation of training data for semantic segmentation of rock thin sections. The video thus systematically presents the complete research pathway from the elucidation of optical principles and mathematical derivation to their application in artificial intelligence.</span><span lang="zh-CN">转动显微镜载物台，可以观察到正交偏光岩石薄片图像中矿物的明暗变化。本视频以这一光学现象为切入点，阐释正交偏光下矿物干涉色的形成机制及亮度变化规律。考虑到研究探索与模型训练过程中的算力约束，同时着眼于发挥垂直领域专业知识的独特优势，为人工智能研究提供具有领域特色的原创性贡献，我们将研究重心由模型端转向数据端，探索如何将科学图像本身所蕴含的物理知识转化为数据层面的方法创新。为此，通过严格的数学推导与理论证明，建立具有物理依据、无需修改模型架构与训练流程、具备即插即用特性的图像合成方法，并将其应用于岩石薄片语义分割的训练数据构建，系统呈现从光学原理解析、数学理论推导到人工智能应用的完整研究路径。</span></p>
+    </section>
+    <section class="chapter-section" id="chapters" aria-labelledby="chapters-title">
+      <div class="chapter-heading"><h2 id="chapters-title" class="bilingual"><span lang="en">Watch by chapter</span><span lang="zh-CN">按章节观看</span></h2><label class="chapter-select" hidden><span class="sr-only" data-zh="选择跳转章节">Jump to a chapter</span><select id="chapter-list">
+          <option value="" data-zh="全部 30 章">All 30 chapters</option>
+          <option value="0" data-zh="00:00　用偏光显微镜观察岩石薄片">00:00  Rock thin sections under polarized light</option>
+          <option value="14" data-zh="00:14　观察一颗矿物晶粒的明暗变化">00:14  Watching one grain brighten and darken</option>
+          <option value="46.5" data-zh="00:46　岩石薄片制作过程">00:46  Preparing a rock thin section</option>
+          <option value="58.8" data-zh="00:58　正交偏光显微镜的成像光路">00:58  The light path through crossed polarizers</option>
+          <option value="92.8" data-zh="01:32　由薄片厚度与折射率计算光程差">01:32  Optical path difference from thickness and refractive index</option>
+          <option value="115.8" data-zh="01:55　由光程差计算相位差">01:55  From optical path difference to phase difference</option>
+          <option value="142.833" data-zh="02:22　从消光位置量出相对转角">02:22  Measuring the angle from extinction</option>
+          <option value="163.1" data-zh="02:43　快、慢分量在检偏方向上的投影与叠加">02:43  Projecting and adding the fast and slow components</option>
+          <option value="208.1" data-zh="03:28　不同波长的透射光强与干涉色的形成">03:28  From wavelength-dependent transmission to interference color</option>
+          <option value="353.333" data-zh="05:53　转动载物台观察晶粒的明暗变化">05:53  How grain brightness changes as the stage rotates</option>
+          <option value="392.2" data-zh="06:32　每次拍摄都是对连续光学变化的离散观测">06:32  Exposures sample a continuous optical response</option>
+          <option value="441.167" data-zh="07:21　透射光强的光谱因子与角度因子">07:21  Spectral and angular factors in transmitted intensity</option>
+          <option value="473.467" data-zh="07:53　从透射光谱得到 RGB 通道响应">07:53  From the transmitted spectrum to RGB</option>
+          <option value="607.167" data-zh="10:07　非消光彩色像素的色相保持不变">10:07  Hue remains constant away from extinction</option>
+          <option value="622" data-zh="10:22　饱和度保持不变，亮度随台角变化">10:22  Saturation stays constant as brightness varies</option>
+          <option value="640" data-zh="10:40　从精准图像重建到物理引导的数据合成">10:40  From image reconstruction to physics-guided data synthesis</option>
+          <option value="892.4" data-zh="14:52　两组晶粒亮度观测值的线性组合">14:52  Combining two sets of grain brightness measurements</option>
+          <option value="904.567" data-zh="15:04　两幅参考图像的逐像素加权合成">15:04  Pixelwise blending of two reference images</option>
+          <option value="942.9" data-zh="15:42　多幅参考图像的加权合成">15:42  Blending multiple reference images</option>
+          <option value="981.067" data-zh="16:21　中间台角的模型亮度与插值亮度">16:21  Model and interpolated brightness at an intermediate angle</option>
+          <option value="1028.567" data-zh="17:08　由亮度函数的曲率估计局部偏差上界">17:08  A local error bound from the curvature of the brightness function</option>
+          <option value="1059.033" data-zh="17:39　根据亮度周期确定要比较的中间台角">17:39  Using periodicity to choose the intermediate stage angle</option>
+          <option value="1086.333" data-zh="18:06　由单位圆横坐标计算归一化亮度偏差">18:06  Brightness error from coordinates on the unit circle</option>
+          <option value="1123.333" data-zh="18:43　等权时可达到的最大归一化亮度偏差">18:43  Maximum normalized brightness error at equal weights</option>
+          <option value="1147.333" data-zh="19:07　由中点求归一化亮度偏差的精确上界">19:07  The exact error bound at the midpoint</option>
+          <option value="1177.333" data-zh="19:37　采样角间隔与最大归一化亮度偏差">19:37  Sampling interval and maximum normalized brightness error</option>
+          <option value="1207.333" data-zh="20:07　将LIB应用于语义分割训练">20:07  Using LIB for semantic segmentation training</option>
+          <option value="1241.167" data-zh="20:41　离线 LIB 在训练前生成样本">20:41  Offline LIB generates samples before training</option>
+          <option value="1254.067" data-zh="20:54　在线 LIB 的分层均匀采样">20:54  Stratified uniform sampling for online LIB</option>
+          <option value="1281.7" data-zh="21:21　离线与在线 LIB 的训练数据流">21:21  Training data flow for offline and online LIB</option>
+        </select></label></div>
+      <div class="chapter-grid">
+        <a class="chapter" data-time="0" href="media/thin-section-lib-en.mp4#t=0" data-zh-href="media/thin-section-lib-zh.mp4#t=0"><img width="480" height="270" src="media/imaging-en.jpg" data-zh-src="media/imaging.jpg" alt=""><div><time>00:00</time><h3 class="bilingual"><span lang="en">Thin sections and crossed polarizers</span><span lang="zh-CN">薄片与正交偏光成像</span></h3></div></a>
+        <a class="chapter" data-time="353.333" href="media/thin-section-lib-en.mp4#t=353.333" data-zh-href="media/thin-section-lib-zh.mp4#t=353.333"><img width="480" height="270" src="media/rotation-en.jpg" data-zh-src="media/rotation.jpg" alt=""><div><time>05:53</time><h3 class="bilingual"><span lang="en">Stage rotation and grain brightness</span><span lang="zh-CN">旋转载物台与晶粒亮度</span></h3></div></a>
+        <a class="chapter" data-time="640" href="media/thin-section-lib-en.mp4#t=640" data-zh-href="media/thin-section-lib-zh.mp4#t=640"><img width="480" height="270" src="media/synthesis-en.jpg" data-zh-src="media/synthesis.jpg" alt=""><div><time>10:40</time><h3 class="bilingual"><span lang="en">Brightness interpolation and image synthesis</span><span lang="zh-CN">LIB 亮度插值与图像合成</span></h3></div></a>
+        <a class="chapter" data-time="1207.333" href="media/thin-section-lib-en.mp4#t=1207.333" data-zh-href="media/thin-section-lib-zh.mp4#t=1207.333"><img width="480" height="270" src="media/training-en.jpg" data-zh-src="media/training.jpg" alt=""><div><time>20:07</time><h3 class="bilingual"><span lang="en">Training with offline and online LIB</span><span lang="zh-CN">离线与在线 LIB 训练</span></h3></div></a>
+      </div>
+    </section>
+  </main>
+  <footer class="page-width" lang="en">
+    <span><span class="bilingual"><span lang="en">Adapted from Eliahu Horwitz’s</span><span lang="zh-CN">页面改编自 Eliahu Horwitz 的</span></span> <a href="https://github.com/eliahuhorwitz/Academic-project-page-template">Academic Project Page Template</a> · <a href="https://github.com/nerfies/nerfies.github.io">Nerfies</a> · <span class="bilingual"><span lang="en">Template license</span><span lang="zh-CN">网页模板</span></span> <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span>
+    <div class="visitor-links">
+      <a class="bilingual original" href="visitors/" data-zh-href="visitors/?lang=zh"><span lang="en">Visitor map</span><span lang="zh-CN">访客地图</span></a>
+      <details><summary class="bilingual"><span lang="en">About visit statistics</span><span lang="zh-CN">关于访问统计</span></summary>
+        <p class="bilingual"><span lang="en">Only the site owner can access individual visit records, including IP address, arrival, time on page and film playback. Records are kept for seven days. Only combined statistics appear on the map. Cloudflare processes these measurements.</span><span lang="zh-CN">仅站主可查看单次访问的 IP、到访时间、前台停留和影片播放明细。明细保存七天，访客地图仅展示汇总。统计由 Cloudflare 处理。</span></p>
+        <button hidden type="button" id="privacy-toggle" class="bilingual"><span lang="en">Turn off visit statistics</span><span lang="zh-CN">关闭访问统计</span></button>
+      </details>
+    </div>
+  </footer>
+</body>
+</html>

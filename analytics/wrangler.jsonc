@@ -1,0 +1,17 @@
+{
+  "name": "research-film-visits",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": { "enabled": false },
+  "d1_databases": [{
+    "binding": "DB", "database_name": "research-film-visits",
+    "database_id": "9717740a-e5f7-4e00-bec3-1753b01bfc5e"
+  }],
+  "ratelimits": [{
+    "name": "LIMITER", "namespace_id": "31847",
+    "simple": { "limit": 180, "period": 60 }
+  }],
+  "triggers": { "crons": ["*/5 * * * *"] }
+}

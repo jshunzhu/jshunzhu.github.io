@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light"><title>Visitor map · Research film</title>
+  <link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="map.css">
+  <script defer src="../analytics-config.js"></script><script defer src="map.js"></script>
+</head>
+<body>
+  <header class="masthead page-width"><a id="back" href="../" class="brand"><img src="../media/lens.png" alt="" width="34" height="34"><span data-zh="返回研究影片">Back to the film</span></a>
+    <div class="language-switch" role="group" aria-label="中文 / English"><button type="button" data-lang="zh" aria-pressed="false">中</button><button type="button" data-lang="en" aria-pressed="true">En</button></div>
+  </header>
+  <main class="map-page page-width">
+    <h1 data-zh="访客地图">Visitor map</h1>
+    <p data-zh="研究影片网站的访问来源与观看情况。日期按北京时间（UTC+8）统计。">Where readers visit from and how they watch the research film. Dates use Beijing time (UTC+8).</p>
+    <section class="atlas" aria-labelledby="locations">
+      <div class="section-top"><h2 id="locations" data-zh="世界标准地图">Standard world map</h2><a href="#region-totals" data-zh="查看地区访问量">View visit counts by region</a></div>
+      <figure class="map-sheet" data-map-lang="en">
+        <a href="world-gs-2021-5452.jpg"><img src="world-gs-2021-5452.jpg" width="1800" height="1270" alt="Open the full-size English standard world map, GS(2021)5452"></a>
+        <figcaption>Ministry of Natural Resources · Map approval no. GS(2021)5452</figcaption>
+      </figure>
+      <figure class="map-sheet" data-map-lang="zh" lang="zh-CN">
+        <a href="world-gs-2021-5443.jpg"><img src="world-gs-2021-5443.jpg" width="1800" height="1270" loading="lazy" alt="查看完整世界标准地图，审图号 GS(2021)5443号"></a>
+        <figcaption>自然资源部监制 · 审图号 GS(2021)5443号</figcaption>
+      </figure>
+      <details class="china-map">
+        <summary data-zh="中国标准地图及南海诸岛附图">Standard map of China and South China Sea islands inset</summary>
+        <figure class="map-sheet">
+          <a href="china-gs-2023-2767.jpg"><img src="china-gs-2023-2767.jpg" width="1800" height="1277" loading="lazy" alt="Open the full-size standard map of China and South China Sea islands inset (Chinese)" data-zh-alt="查看完整中国标准地图及南海诸岛附图"></a>
+          <figcaption data-zh="自然资源部监制 · 审图号 GS(2023)2767号">Ministry of Natural Resources · Map approval no. GS(2023)2767</figcaption>
+        </figure>
+      </details>
+      <small><a href="https://bzdt.ch.mnr.gov.cn/" data-zh="自然资源部标准地图服务">Ministry of Natural Resources Standard Map Service</a></small>
+    </section>
+    <p id="status" role="status" aria-live="polite">Loading statistics…</p>
+    <div id="report" hidden>
+      <section aria-labelledby="week"><div class="section-top"><h2 id="week" data-zh="最近七天">Last seven days</h2><span id="date-range"></span></div>
+        <dl class="metrics"><div><dt data-zh="访问次数">Visits</dt><dd id="visits"></dd></div><div><dt data-zh="起播访问">Visits with playback</dt><dd id="plays"></dd></div><div><dt data-zh="播放率">Play rate</dt><dd id="rate"></dd></div><div><dt data-zh="累计观看">Total watch time</dt><dd id="watched"></dd></div><div><dt data-zh="前台停留中位数">Median time on page</dt><dd id="dwell"></dd></div><div><dt data-zh="观看时长中位数">Median per playing visit</dt><dd id="watch"></dd></div></dl>
+      </section>
+      <div class="tables">
+        <section><h2 data-zh="每日访问">Daily visits</h2><table><thead><tr><th data-zh="日期">Date</th><th data-zh="访问">Visits</th><th data-zh="起播">Played</th></tr></thead><tbody id="days"></tbody></table></section>
+        <section id="region-totals"><h2 data-zh="国家和地区">Countries and regions</h2><table><thead><tr><th data-zh="来源">Location</th><th data-zh="累计访问">All-time visits</th></tr></thead><tbody id="countries"></tbody></table></section>
+      </div>
+      <p class="note" data-zh="统计对象是研究影片页面。每次打开或刷新计为一次访问。观看时长只累计在前台实际播放的时间。此地图页本身不计入访问。">Visits count loads of the film page, including refreshes. Watch time counts playback while the page is visible. Opening this map does not add a visit.</p>
+    </div>
+  </main>
+</body></html>

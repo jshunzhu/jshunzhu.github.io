@@ -1,0 +1,45 @@
+name: Publish research film
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: Add both original films from the public release
+        working-directory: site/media
+        run: |
+          curl --fail --location --retry 4 --silent --show-error --output thin-section-lib-zh.mp4 \
+            https://github.com/jshunzhu/jshunzhu.github.io/releases/download/film-v46/thin-section-lib-zh.mp4?revision=26
+          echo '5306d27358e324b16bdb2ff88feb2a8a101eb125937d8ea11d56a64748e7bb0d  thin-section-lib-zh.mp4' | sha256sum --check
+          curl --fail --location --retry 4 --silent --show-error --output thin-section-lib-en.mp4 \
+            https://github.com/jshunzhu/jshunzhu.github.io/releases/download/film-v46/thin-section-lib-en.mp4?revision=26
+          echo 'f2a3dd7c1e7afe5fbe40e687efc5cc319869c0a1eda6f1286487261bda85d854  thin-section-lib-en.mp4' | sha256sum --check
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
